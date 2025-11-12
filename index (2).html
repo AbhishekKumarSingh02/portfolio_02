@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abhishek Singh | Data Engineer Portfolio</title>
+  <style>
+    /* ====== Base Styles ====== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background-color: #0f172a;
+      color: #e2e8f0;
+      line-height: 1.6;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      background-color: #1e293b;
+      color: #fff;
+      text-align: center;
+      padding: 3rem 1rem;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+      position: relative;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 0.4rem;
+      color: #38bdf8;
+    }
+
+    header h3 {
+      font-weight: 400;
+      color: #cbd5e1;
+      margin-bottom: 0.8rem;
+    }
+
+    .resume-btn {
+      position: absolute;
+      right: 5%;
+      top: 15%;
+      background-color: #38bdf8;
+      color: #0f172a;
+      padding: 0.6rem 1.2rem;
+      border-radius: 6px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .resume-btn:hover {
+      background-color: #0284c7;
+      color: #fff;
+    }
+
+    nav {
+      background: #0f172a;
+      display: flex;
+      justify-content: center;
+      padding: 1rem;
+      gap: 2rem;
+      border-top: 1px solid #1e293b;
+      border-bottom: 1px solid #1e293b;
+    }
+
+    nav a {
+      color: #94a3b8;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #38bdf8;
+    }
+
+    section {
+      padding: 3rem 10%;
+      opacity: 0;
+      transform: translateY(40px);
+      transition: all 0.8s ease-out;
+    }
+
+    section.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    h2 {
+      color: #38bdf8;
+      margin-bottom: 1rem;
+      font-size: 1.8rem;
+    }
+
+    p {
+      color: #cbd5e1;
+    }
+
+    /* ====== Skills & Projects ====== */
+    .skills, .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+    }
+
+/* === Contact Section: Make Everything White === */
+#contact a {
+  color: #ffffff;                 /* headings, text, and links white */
+  text-decoration: none;
+  font-weight: 500;
+}
+
+#contact a:hover {
+  color: #38bdf8;                 /* light blue on hover */
+}
+
+
+
+    .card {
+      background: #1e293b;
+      padding: 1.5rem;
+      border-radius: 12px;
+      box-shadow: 0 3px 6px rgba(0, 0, 0, 0.3);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 0 15px rgba(56, 189, 248, 0.6);
+    }
+
+    .card h3 {
+      color: #38bdf8;
+      margin-bottom: 0.6rem;
+    }
+
+    /* Highlighted Projects */
+    .highlight {
+      border: 1px solid #38bdf8;
+      background: rgba(56, 189, 248, 0.1);
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem;
+      background-color: #1e293b;
+      color: #94a3b8;
+    }
+
+    footer a {
+      color: #38bdf8;
+      text-decoration: none;
+      margin: 0 0.3rem;
+    }
+
+    @media (max-width: 768px) {
+      section {
+        padding: 2rem 5%;
+      }
+      header h1 {
+        font-size: 1.9rem;
+      }
+      .resume-btn {
+        position: static;
+        margin-top: 1rem;
+        display: inline-block;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Abhishek Singh</h1>
+    <h3>Data Engineer | 4 YOE | Python | ETL | Kafka | Airflow | PySpark | AWS</h3>
+    <p>Noida, India | <a href="mailto:abhisagar0001@gmail.com" style="color:#38bdf8;">abhisagar0001@gmail.com</a> | +91-7870746476</p>
+    <a class="resume-btn" href="C:\Users\23166676\Downloads/Abhishek-Singh-DE.pdf" download>📄 Download Resume</a>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>🚀 I’m a Data Engineer with 4+ years of experience building scalable ETL pipelines, real-time data workflows, and end-to-end data solutions. Currently part of Airtel Africa’s telecom data platform team, focusing on automation, ingestion, and data quality monitoring.</p>
+    <p>Passionate about modern data stacks, pipeline reliability, and performance optimization using tools like Kafka, Airflow, Striim, and AWS.</p>
+  </section>
+
+  <section id="skills">
+    <h2>Technical Skills</h2>
+    <div class="skills">
+      <div class="card"><h3>Languages</h3><p>SQL, Python, Java, Shell Scripting</p></div>
+      <div class="card"><h3>Tools & Frameworks</h3><p>Apache Kafka, Airflow, PySpark, Striim</p></div>
+      <div class="card"><h3>Databases</h3><p>PostgreSQL, MySQL, AWS Redshift</p></div>
+      <div class="card"><h3>Monitoring Tools</h3><p>Grafana, Monit, JIRA, Jitbit, GLPI</p></div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Highlighted Projects</h2>
+    <div class="projects">
+      <div class="card highlight">
+        <h3>📊 Campaign Management Data Pipeline</h3>
+        <p>Developed scalable data ingestion pipelines for Airtel Africa using Kafka and Striim. Integrated 10+ OPCOs, reducing latency by 35% and ensuring data reliability across telecom operations.</p>
+      </div>
+      <div class="card highlight">
+        <h3>⚙️ Automated ETL Framework (Airflow + Python)</h3>
+        <p>Built reusable ETL workflows for multi-source ingestion into AWS Redshift. Optimized SQL and Airflow DAGs, improving performance by 40% and ensuring fault-tolerant data delivery.</p>
+      </div>
+      <div class="card">
+        <h3>📈 Real-Time Log Monitoring Dashboard</h3>
+        <p>Integrated Grafana dashboards and automated log monitoring scripts using Bash and Python to visualize ETL health and alert for anomalies in real-time.</p>
+      </div>
+      <div class="card">
+        <h3>💾 Data Lake Integration (AWS Glue + Redshift)</h3>
+        <p>Developed Glue ETL jobs to clean and catalog incoming data. Implemented Redshift-based analytics data lake to serve BI and reporting teams efficiently.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div class="skills">
+      <div class="card"><h3>Master of Computer Application</h3><p>Vellore Institute of Technology (2020–2022) | GPA: 8.6/10</p></div>
+      <div class="card"><h3>Bachelor of Computer Application</h3><p>Sher Shah College (2016–2019) | 74.48%</p></div>
+    </div>
+  </section>
+
+
+
+
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>📧 <a href="mailto:abhisagar0001@gmail.com">abhisagar0001@gmail.com</a></p>
+    <p>📱 +91-7870746476</p>
+    <p>🌐 <a href="https://www.linkedin.com/in/abhishek-singh-021998/" target="_blank">linkedin.com/in/abhishek-singh</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 Abhishek Singh || Built with using HTML, CSS & JS</p>
+  </footer>
+
+  <script>
+    // Reveal sections on scroll
+    const sections = document.querySelectorAll("section");
+    const revealOnScroll = () => {
+      const trigger = window.innerHeight * 0.8;
+      sections.forEach((sec) => {
+        const top = sec.getBoundingClientRect().top;
+        if (top < trigger) sec.classList.add("visible");
+      });
+    };
+    window.addEventListener("scroll", revealOnScroll);
+    revealOnScroll();
+  </script>
+</body>
+</html>
